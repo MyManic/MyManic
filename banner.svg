@@ -1,151 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="bannerTitle bannerDesc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">MyManic</title>
-  <desc id="bannerDesc">A boy who isn't going to stop. Building on the web, turning interesting ideas into projects, and exploring AI agents.</desc>
+  <desc id="bannerDesc">A manga-style profile banner. A boy who isn't going to stop. Working on the web, interesting projects, and AI agents.</desc>
 
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050816"/>
-      <stop offset="0.55" stop-color="#0a1024"/>
-      <stop offset="1" stop-color="#12112c"/>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fcf8ee"/>
+      <stop offset="0.55" stop-color="#f4eddd"/>
+      <stop offset="1" stop-color="#e9dec9"/>
     </linearGradient>
 
-    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#f472b6" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="titleGrad" x1="70" y1="96" x2="500" y2="170" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#67e8f9"/>
-      <stop offset="0.48" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#f472b6"/>
+    <linearGradient id="sunRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ee3f4c"/>
+      <stop offset="0.6" stop-color="#df2b3b"/>
+      <stop offset="1" stop-color="#c81f31"/>
     </linearGradient>
 
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.8"/>
-      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0.75"/>
-    </linearGradient>
+    <pattern id="halftoneRed" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="5" cy="5" r="1.65" fill="#8c1522" fill-opacity="0.48"/>
+    </pattern>
 
-    <linearGradient id="termGrad" x1="714" y1="66" x2="1132" y2="302" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.75"/>
-      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0.7"/>
-    </linearGradient>
-
-    <linearGradient id="termFill" x1="714" y1="66" x2="1132" y2="302" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0c1630"/>
-      <stop offset="1" stop-color="#100f28"/>
-    </linearGradient>
-
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#334155" stroke-width="1" opacity="0.30"/>
+    <pattern id="halftoneInk" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <circle cx="5" cy="5" r="1.35" fill="#161616" fill-opacity="0.34"/>
     </pattern>
 
     <clipPath id="frame">
-      <rect x="0" y="0" width="1200" height="360" rx="26"/>
+      <rect x="0" y="0" width="1200" height="420" rx="26"/>
     </clipPath>
-
-    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <clipPath id="sunClip">
+      <circle cx="976" cy="154" r="192"/>
+    </clipPath>
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="1196" height="80" rx="17"/>
+    </clipPath>
   </defs>
 
   <style>
-    .float-slow { animation: floatSlow 7s ease-in-out infinite; }
-    .float { animation: float 5.5s ease-in-out infinite; }
-    .float-late { animation: float 6.5s ease-in-out -2.5s infinite; }
-    .pulse { animation: pulse 3.2s ease-in-out infinite; }
-    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
-    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @media (prefers-reduced-motion: reduce) {
-      .float-slow, .float, .float-late, .pulse { animation: none; }
-    }
+    .twinkle { animation: twinkle 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .twinkle-late { animation: twinkle 4.4s ease-in-out -1.9s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.32; } }
+    @media (prefers-reduced-motion: reduce) { .twinkle, .twinkle-late { animation: none; } }
   </style>
 
   <g clip-path="url(#frame)">
-    <!-- Background -->
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <circle cx="270" cy="10" r="270" fill="url(#orbCyan)"/>
-    <circle cx="990" cy="340" r="320" fill="url(#orbViolet)"/>
-    <circle cx="50" cy="365" r="240" fill="url(#orbPink)"/>
+    <!-- Paper -->
+    <rect width="1200" height="420" fill="url(#paper)"/>
 
-    <!-- Subtle diagonal light streak -->
-    <path d="M 560 360 L 760 0 L 830 0 L 630 360 Z" fill="#8b5cf6" opacity="0.045"/>
-    <path d="M 880 360 L 1070 0 L 1095 0 L 905 360 Z" fill="#22d3ee" opacity="0.035"/>
+    <!-- Screentone corner -->
+    <path d="M 0 296 L 0 420 L 150 420 Z" fill="url(#halftoneInk)" opacity="0.9"/>
+    <path d="M 1200 0 L 1200 76 L 1100 0 Z" fill="url(#halftoneInk)" opacity="0.75"/>
 
-    <!-- Decorative sparks -->
-    <g class="float" opacity="0.65">
-      <path d="M 664 52 v 12 M 658 58 h 12" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+    <!-- Manga focus lines -->
+    <g>
+      <path d="M 815.9 -51.5 L 582.4 -685.8 L 577.5 -684.0 Z" fill="#161616" opacity="0.12"/>
+      <path d="M 836.8 -52.5 L 651.2 -708.2 L 646.9 -707.0 Z" fill="#161616" opacity="0.11"/>
+      <path d="M 851.2 -58.2 L 704.8 -721.8 L 701.0 -720.9 Z" fill="#161616" opacity="0.28"/>
+      <path d="M 863.0 -93.2 L 766.8 -733.3 L 760.0 -732.3 Z" fill="#161616" opacity="0.23"/>
+      <path d="M 894.4 -61.4 L 861.5 -742.9 L 855.1 -742.5 Z" fill="#161616" opacity="0.16"/>
+      <path d="M 900.1 -77.4 L 883.9 -743.7 L 877.7 -743.5 Z" fill="#161616" opacity="0.14"/>
+      <path d="M 927.5 -80.7 L 976.4 -741.5 L 971.7 -741.8 Z" fill="#161616" opacity="0.11"/>
+      <path d="M 940.1 -98.1 L 1012.0 -738.2 L 1008.0 -738.7 Z" fill="#161616" opacity="0.17"/>
+      <path d="M 961.3 -71.7 L 1094.6 -725.3 L 1088.7 -726.5 Z" fill="#161616" opacity="0.25"/>
+      <path d="M 983.2 -80.5 L 1157.9 -710.2 L 1151.6 -711.9 Z" fill="#161616" opacity="0.26"/>
+      <path d="M 997.5 -50.3 L 1230.7 -686.9 L 1227.0 -688.2 Z" fill="#161616" opacity="0.27"/>
+      <path d="M 1005.4 -42.2 L 1266.1 -673.1 L 1261.1 -675.2 Z" fill="#161616" opacity="0.27"/>
+      <path d="M 1034.7 -46.7 L 1345.5 -636.0 L 1340.7 -638.5 Z" fill="#161616" opacity="0.23"/>
+      <path d="M 1065.3 -65.8 L 1395.1 -608.0 L 1389.2 -611.5 Z" fill="#161616" opacity="0.20"/>
+      <path d="M 1077.0 -48.3 L 1445.0 -575.5 L 1440.7 -578.5 Z" fill="#161616" opacity="0.32"/>
+      <path d="M 1087.6 -16.4 L 1516.9 -520.2 L 1512.8 -523.6 Z" fill="#161616" opacity="0.10"/>
+      <path d="M 1090.3 7.8 L 1562.7 -478.5 L 1561.3 -479.8 Z" fill="#161616" opacity="0.27"/>
+      <path d="M 1113.9 8.5 L 1605.2 -434.5 L 1600.8 -439.3 Z" fill="#161616" opacity="0.12"/>
+      <path d="M 1152.5 8.6 L 1656.0 -373.3 L 1652.2 -378.2 Z" fill="#161616" opacity="0.29"/>
+      <path d="M 1137.1 41.2 L 1688.7 -327.6 L 1685.0 -333.0 Z" fill="#161616" opacity="0.31"/>
+      <path d="M 1138.1 56.8 L 1713.0 -289.3 L 1711.5 -291.8 Z" fill="#161616" opacity="0.21"/>
+      <path d="M 1136.4 82.1 L 1750.0 -221.8 L 1748.3 -225.4 Z" fill="#161616" opacity="0.18"/>
+      <path d="M 1185.7 92.4 L 1789.5 -130.4 L 1788.0 -134.6 Z" fill="#161616" opacity="0.24"/>
+      <path d="M 1201.9 100.8 L 1803.1 -90.9 L 1801.3 -96.6 Z" fill="#161616" opacity="0.29"/>
+      <path d="M 1180.6 137.0 L 1827.0 -1.7 L 1826.5 -3.8 Z" fill="#161616" opacity="0.24"/>
+      <path d="M 1171.7 150.7 L 1834.7 38.1 L 1834.2 35.7 Z" fill="#161616" opacity="0.17"/>
+      <path d="M 1170.3 165.3 L 1841.7 87.7 L 1841.5 85.5 Z" fill="#161616" opacity="0.18"/>
+      <path d="M 1199.8 188.7 L 1847.7 173.8 L 1847.7 171.4 Z" fill="#161616" opacity="0.16"/>
+      <path d="M 1170.3 201.7 L 1847.7 219.6 L 1847.8 213.3 Z" fill="#161616" opacity="0.32"/>
+      <path d="M 1166.9 221.9 L 1843.2 290.5 L 1843.5 288.4 Z" fill="#161616" opacity="0.18"/>
+      <path d="M 1168.5 243.1 L 1832.9 364.0 L 1833.2 362.3 Z" fill="#161616" opacity="0.31"/>
+      <path d="M 1188.3 260.3 L 1824.0 407.0 L 1824.4 405.3 Z" fill="#161616" opacity="0.22"/>
+      <path d="M 1186.9 297.5 L 1790.8 518.8 L 1791.9 515.9 Z" fill="#161616" opacity="0.18"/>
+      <path d="M 1171.6 309.3 L 1770.4 569.9 L 1772.8 564.4 Z" fill="#161616" opacity="0.17"/>
+      <path d="M 1188.0 338.4 L 1744.4 625.1 L 1747.3 619.4 Z" fill="#161616" opacity="0.28"/>
+      <path d="M 1136.3 337.4 L 1705.9 692.9 L 1708.3 689.1 Z" fill="#161616" opacity="0.18"/>
+      <path d="M 1135.3 344.9 L 1693.4 712.4 L 1695.1 709.9 Z" fill="#161616" opacity="0.25"/>
+      <path d="M 1148.0 394.1 L 1630.7 797.2 L 1635.2 791.7 Z" fill="#161616" opacity="0.31"/>
+      <path d="M 1104.7 379.0 L 1595.3 837.3 L 1597.1 835.3 Z" fill="#161616" opacity="0.14"/>
+      <path d="M 1108.0 426.9 L 1521.8 907.9 L 1525.1 905.1 Z" fill="#161616" opacity="0.24"/>
+      <path d="M 1089.1 428.4 L 1483.0 939.6 L 1488.3 935.5 Z" fill="#161616" opacity="0.27"/>
+      <path d="M 1049.4 421.0 L 1405.6 993.5 L 1410.7 990.3 Z" fill="#161616" opacity="0.17"/>
+      <path d="M 1030.3 446.5 L 1318.7 1041.5 L 1322.1 1039.9 Z" fill="#161616" opacity="0.31"/>
+      <path d="M 1011.4 437.4 L 1276.9 1060.6 L 1279.1 1059.6 Z" fill="#161616" opacity="0.30"/>
+      <path d="M 1003.5 485.2 L 1199.5 1089.7 L 1206.2 1087.4 Z" fill="#161616" opacity="0.24"/>
+      <path d="M 969.0 451.7 L 1125.2 1110.6 L 1126.8 1110.2 Z" fill="#161616" opacity="0.31"/>
+      <path d="M 955.9 503.3 L 1050.9 1125.1 L 1054.9 1124.5 Z" fill="#161616" opacity="0.29"/>
+      <path d="M 929.8 465.2 L 982.2 1133.1 L 985.4 1132.8 Z" fill="#161616" opacity="0.15"/>
+      <path d="M 908.3 476.1 L 907.8 1136.0 L 910.2 1136.0 Z" fill="#161616" opacity="0.30"/>
+      <path d="M 886.1 485.2 L 833.7 1133.1 L 840.4 1133.6 Z" fill="#161616" opacity="0.19"/>
+      <path d="M 859.9 478.9 L 748.3 1122.3 L 752.7 1123.1 Z" fill="#161616" opacity="0.10"/>
+      <path d="M 850.6 444.7 L 693.7 1111.3 L 699.6 1112.6 Z" fill="#161616" opacity="0.14"/>
+      <path d="M 816.6 469.5 L 608.4 1087.0 L 611.6 1088.1 Z" fill="#161616" opacity="0.21"/>
     </g>
-    <g class="float-late" opacity="0.65">
-      <path d="M 1156 312 v 10 M 1151 317 h 10" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
-    </g>
-    <g class="float" opacity="0.55">
-      <circle cx="668" cy="322" r="2.4" fill="#a78bfa"/>
-      <circle cx="1146" cy="46" r="2.2" fill="#67e8f9"/>
-    </g>
 
-    <!-- Greeting pill -->
-    <rect x="70" y="50" width="192" height="38" rx="19" fill="#0f172a" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.42"/>
-    <g class="pulse">
-      <circle cx="94" cy="69" r="9" fill="none" stroke="#34d399" stroke-opacity="0.35"/>
-      <circle cx="94" cy="69" r="4.5" fill="#34d399"/>
-    </g>
-    <text x="112" y="74" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#a5f3fc">HELLO, WORLD</text>
-
-    <!-- Name -->
-    <text x="68" y="168" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-2.5" fill="url(#titleGrad)">MyManic</text>
-
-    <!-- Tagline -->
-    <text x="70" y="220" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="#e2e8f0">A boy who <tspan fill="#67e8f9">isn't going to stop.</tspan></text>
-
-    <!-- Focus chips -->
-    <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" letter-spacing="2" text-anchor="middle">
-      <rect x="70" y="254" width="102" height="42" rx="21" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-opacity="0.5"/>
-      <text x="121" y="280" fill="#67e8f9">WEB</text>
-
-      <rect x="184" y="254" width="142" height="42" rx="21" fill="#a78bfa" fill-opacity="0.10" stroke="#a78bfa" stroke-opacity="0.5"/>
-      <text x="255" y="280" fill="#c4b5fd">PROJECTS</text>
-
-      <rect x="338" y="254" width="158" height="42" rx="21" fill="#f472b6" fill-opacity="0.10" stroke="#f472b6" stroke-opacity="0.5"/>
-      <text x="417" y="280" fill="#f9a8d4">AI AGENTS</text>
+    <!-- Rising sun disc -->
+    <circle cx="976" cy="154" r="192" fill="url(#sunRed)"/>
+    <g clip-path="url(#sunClip)">
+      <rect x="780" y="-40" width="400" height="400" fill="url(#halftoneRed)"/>
+      <circle cx="976" cy="154" r="192" fill="none" stroke="#8c1522" stroke-opacity="0.35" stroke-width="2"/>
     </g>
 
-    <!-- Terminal card -->
-    <g class="float-slow">
-      <rect x="714" y="66" width="418" height="236" rx="18" fill="url(#termFill)" fill-opacity="0.9" stroke="url(#termGrad)" stroke-width="1.6"/>
-      <circle cx="740" cy="92" r="5.5" fill="#fb7185"/>
-      <circle cx="762" cy="92" r="5.5" fill="#fbbf24"/>
-      <circle cx="784" cy="92" r="5.5" fill="#34d399"/>
-      <text x="923" y="97" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#94a3b8">mymanic.js</text>
-      <path d="M 732 113 H 1114" stroke="#1e293b" stroke-width="1"/>
+    <!-- Editorial issue tag -->
+    <rect x="64" y="44" width="306" height="40" rx="3" fill="#151515"/>
+    <rect x="80" y="57" width="14" height="14" rx="1" fill="#e63946"/>
+    <text x="106" y="70" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="1.9" fill="#fcf8ee">MANGA PROFILE // VOL. 01</text>
 
-      <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" xml:space="preserve">
-        <text x="740" y="145"><tspan fill="#f472b6" font-weight="600">const</tspan><tspan fill="#e2e8f0"> mymanic</tspan><tspan fill="#94a3b8"> = {</tspan></text>
-        <text x="762" y="168"><tspan fill="#67e8f9">web</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'building'</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="762" y="191"><tspan fill="#c4b5fd">projects</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'interesting'</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="762" y="214"><tspan fill="#f9a8d4">aiAgents</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'exploring'</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="762" y="237"><tspan fill="#fda4af">stop</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#60a5fa">false</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="740" y="260" fill="#94a3b8">}</text>
-        <text x="740" y="283" font-size="13.5" fill="#64748b">// won't stop.</text>
+    <!-- Brand title -->
+    <g transform="translate(72 233) skewX(-5)" font-family="Impact,Haettenschweiler,'Arial Narrow Bold','Arial Black',sans-serif" font-size="140" font-weight="400">
+      <text x="0" y="0" textLength="492" lengthAdjust="spacingAndGlyphs" fill="#e63946">MyManic</text>
+      <text x="-8" y="-8" textLength="492" lengthAdjust="spacingAndGlyphs" fill="#141414">MyManic</text>
+    </g>
+
+    <!-- Sparkles -->
+    <g class="twinkle" transform="translate(590 126)">
+      <path d="M 0 -15 Q 2.4 -2.4 15 0 Q 2.4 2.4 0 15 Q -2.4 2.4 -15 0 Q -2.4 -2.4 0 -15 Z" fill="#e63946"/>
+    </g>
+    <g class="twinkle-late" transform="translate(646 306) scale(0.55)">
+      <path d="M 0 -15 Q 2.4 -2.4 15 0 Q 2.4 2.4 0 15 Q -2.4 2.4 -15 0 Q -2.4 -2.4 0 -15 Z" fill="#141414"/>
+    </g>
+    <path d="M 620 74 v 12 M 614 80 h 12" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Speech bubble -->
+    <rect x="64" y="252" width="540" height="80" rx="30" fill="#fffdf8" stroke="#141414" stroke-width="4.5"/>
+    <path d="M 130 257 L 96 222 L 178 257 Z" fill="#fffdf8" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="134" y="247" width="42" height="11" fill="#fffdf8"/>
+    <text x="334" y="303" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="800" fill="#141414">A boy who <tspan fill="#d62839">isn't going to stop.</tspan></text>
+
+    <!-- Genre stamps -->
+    <g font-family="Impact,Haettenschweiler,'Arial Narrow Bold','Arial Black',sans-serif" font-size="20" letter-spacing="2.2" text-anchor="middle">
+      <rect x="64" y="352" width="120" height="40" rx="4" fill="#151515"/>
+      <text x="124" y="380" fill="#fcf8ee">WEB</text>
+
+      <rect x="194" y="352" width="170" height="40" rx="4" fill="#151515"/>
+      <text x="279" y="380" fill="#fcf8ee">PROJECTS</text>
+
+      <rect x="374" y="352" width="190" height="40" rx="4" fill="#d62839" stroke="#141414" stroke-width="3"/>
+      <text x="469" y="380" fill="#fffdf8">AI AGENTS</text>
+    </g>
+
+    <!-- Current arc card -->
+    <g transform="rotate(2.2 914 200)">
+      <!-- hard ink shadow -->
+      <rect x="716" y="66" width="420" height="292" rx="14" fill="#141414"/>
+
+      <!-- card -->
+      <rect x="704" y="54" width="420" height="292" rx="14" fill="#fffdf8"/>
+
+      <!-- header -->
+      <path d="M 718 54 H 1110 Q 1124 54 1124 68 V 110 H 704 V 68 Q 704 54 718 54 Z" fill="#141414"/>
+      <text x="730" y="92" font-family="Impact,Haettenschweiler,'Arial Narrow Bold','Arial Black',sans-serif" font-size="26" letter-spacing="2.3" fill="#fcf8ee">CURRENT ARC</text>
+      <circle cx="1025" cy="85" r="4.5" fill="#ff6b78"/>
+      <text x="1100" y="90" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#ffb7be">ONGOING</text>
+
+      <!-- card outline on top -->
+      <rect x="704" y="54" width="420" height="292" rx="14" fill="none" stroke="#141414" stroke-width="4.5"/>
+
+      <!-- row separators -->
+      <path d="M 728 168 H 1100 M 728 224 H 1100 M 728 280 H 1100" stroke="#141414" stroke-opacity="0.22" stroke-width="1.5"/>
+
+      <!-- rows -->
+      <g font-family="Impact,Haettenschweiler,'Arial Narrow Bold','Arial Black',sans-serif">
+        <text x="730" y="149" font-size="31" fill="#d62839">01</text>
+        <text x="786" y="149" font-size="29" letter-spacing="0.8" fill="#141414">WEB</text>
+
+        <text x="730" y="205" font-size="31" fill="#d62839">02</text>
+        <text x="786" y="205" font-size="29" letter-spacing="0.8" fill="#141414">PROJECTS</text>
+
+        <text x="730" y="261" font-size="31" fill="#d62839">03</text>
+        <text x="786" y="261" font-size="29" letter-spacing="0.8" fill="#141414">AI AGENTS</text>
+
+        <text x="730" y="317" font-size="31" fill="#d62839">04</text>
+        <text x="786" y="317" font-size="29" letter-spacing="0.8" fill="#141414">STOP</text>
+      </g>
+
+      <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="700" letter-spacing="1.2" text-anchor="end">
+        <text x="1100" y="148" fill="#2c2c2c">BUILDING</text>
+        <text x="1100" y="204" fill="#2c2c2c">CREATING</text>
+        <text x="1100" y="260" fill="#2c2c2c">EXPLORING</text>
+        <text x="1100" y="316" fill="#d62839">FALSE</text>
       </g>
     </g>
 
-    <!-- Rounded frame border -->
-    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="25.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+    <!-- Ink frame -->
+    <rect x="1.25" y="1.25" width="1197.5" height="417.5" rx="25.25" fill="none" stroke="#141414" stroke-width="2.5" opacity="0.9"/>
   </g>
 </svg>
