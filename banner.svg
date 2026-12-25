@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">MyManic</title>
+  <desc id="bannerDesc">A boy who isn't going to stop. Building on the web, turning interesting ideas into projects, and exploring AI agents.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0a1024"/>
+      <stop offset="1" stop-color="#12112c"/>
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="70" y1="96" x2="500" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.48" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="termGrad" x1="714" y1="66" x2="1132" y2="302" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="termFill" x1="714" y1="66" x2="1132" y2="302" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c1630"/>
+      <stop offset="1" stop-color="#100f28"/>
+    </linearGradient>
+
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#334155" stroke-width="1" opacity="0.30"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="360" rx="26"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .float-slow { animation: floatSlow 7s ease-in-out infinite; }
+    .float { animation: float 5.5s ease-in-out infinite; }
+    .float-late { animation: float 6.5s ease-in-out -2.5s infinite; }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .float-slow, .float, .float-late, .pulse { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- Background -->
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <circle cx="270" cy="10" r="270" fill="url(#orbCyan)"/>
+    <circle cx="990" cy="340" r="320" fill="url(#orbViolet)"/>
+    <circle cx="50" cy="365" r="240" fill="url(#orbPink)"/>
+
+    <!-- Subtle diagonal light streak -->
+    <path d="M 560 360 L 760 0 L 830 0 L 630 360 Z" fill="#8b5cf6" opacity="0.045"/>
+    <path d="M 880 360 L 1070 0 L 1095 0 L 905 360 Z" fill="#22d3ee" opacity="0.035"/>
+
+    <!-- Decorative sparks -->
+    <g class="float" opacity="0.65">
+      <path d="M 664 52 v 12 M 658 58 h 12" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g class="float-late" opacity="0.65">
+      <path d="M 1156 312 v 10 M 1151 317 h 10" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g class="float" opacity="0.55">
+      <circle cx="668" cy="322" r="2.4" fill="#a78bfa"/>
+      <circle cx="1146" cy="46" r="2.2" fill="#67e8f9"/>
+    </g>
+
+    <!-- Greeting pill -->
+    <rect x="70" y="50" width="192" height="38" rx="19" fill="#0f172a" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.42"/>
+    <g class="pulse">
+      <circle cx="94" cy="69" r="9" fill="none" stroke="#34d399" stroke-opacity="0.35"/>
+      <circle cx="94" cy="69" r="4.5" fill="#34d399"/>
+    </g>
+    <text x="112" y="74" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#a5f3fc">HELLO, WORLD</text>
+
+    <!-- Name -->
+    <text x="68" y="168" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-2.5" fill="url(#titleGrad)">MyManic</text>
+
+    <!-- Tagline -->
+    <text x="70" y="220" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="#e2e8f0">A boy who <tspan fill="#67e8f9">isn't going to stop.</tspan></text>
+
+    <!-- Focus chips -->
+    <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" letter-spacing="2" text-anchor="middle">
+      <rect x="70" y="254" width="102" height="42" rx="21" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="121" y="280" fill="#67e8f9">WEB</text>
+
+      <rect x="184" y="254" width="142" height="42" rx="21" fill="#a78bfa" fill-opacity="0.10" stroke="#a78bfa" stroke-opacity="0.5"/>
+      <text x="255" y="280" fill="#c4b5fd">PROJECTS</text>
+
+      <rect x="338" y="254" width="158" height="42" rx="21" fill="#f472b6" fill-opacity="0.10" stroke="#f472b6" stroke-opacity="0.5"/>
+      <text x="417" y="280" fill="#f9a8d4">AI AGENTS</text>
+    </g>
+
+    <!-- Terminal card -->
+    <g class="float-slow">
+      <rect x="714" y="66" width="418" height="236" rx="18" fill="url(#termFill)" fill-opacity="0.9" stroke="url(#termGrad)" stroke-width="1.6"/>
+      <circle cx="740" cy="92" r="5.5" fill="#fb7185"/>
+      <circle cx="762" cy="92" r="5.5" fill="#fbbf24"/>
+      <circle cx="784" cy="92" r="5.5" fill="#34d399"/>
+      <text x="923" y="97" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#94a3b8">mymanic.js</text>
+      <path d="M 732 113 H 1114" stroke="#1e293b" stroke-width="1"/>
+
+      <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" xml:space="preserve">
+        <text x="740" y="145"><tspan fill="#f472b6" font-weight="600">const</tspan><tspan fill="#e2e8f0"> mymanic</tspan><tspan fill="#94a3b8"> = {</tspan></text>
+        <text x="762" y="168"><tspan fill="#67e8f9">web</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'building'</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="762" y="191"><tspan fill="#c4b5fd">projects</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'interesting'</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="762" y="214"><tspan fill="#f9a8d4">aiAgents</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">'exploring'</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="762" y="237"><tspan fill="#fda4af">stop</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#60a5fa">false</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="740" y="260" fill="#94a3b8">}</text>
+        <text x="740" y="283" font-size="13.5" fill="#64748b">// won't stop.</text>
+      </g>
+    </g>
+
+    <!-- Rounded frame border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="25.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  </g>
+</svg>
